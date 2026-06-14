@@ -31,7 +31,7 @@ export default function App() {
         <About />
 
         <CurveDivider flip />
-        <div style={{ position: 'relative' }}>
+        <div style={{ position: 'relative', overflow: 'hidden' }}>
           <Blob top="5%" left="-5%" size={380} />
           <Services />
         </div>

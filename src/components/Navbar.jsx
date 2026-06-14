@@ -32,6 +32,7 @@ export default function Navbar() {
         top: 0,
         left: 0,
         right: 0,
+        width: '100%',
         zIndex: 200,
         transition: 'background 0.4s ease, border-color 0.4s ease, padding 0.4s ease',
         background: scrolled || open ? 'rgba(11,10,8,0.85)' : 'transparent',

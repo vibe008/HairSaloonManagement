@@ -30,8 +30,10 @@
   box-sizing: border-box;
 }
 
-html {
+html, body {
   scroll-behavior: smooth;
+  overflow-x: hidden;
+  max-width: 100%;
 }
 
 body {
@@ -40,7 +42,6 @@ body {
   font-family: var(--font-body);
   font-weight: 300;
   line-height: 1.6;
-  overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -96,6 +97,7 @@ h1, h2, h3, h4 {
 .section {
   position: relative;
   padding: var(--section-pad) 0;
+  overflow: hidden;
 }
 
 .eyebrow {
@@ -292,6 +294,8 @@ h1, h2, h3, h4 {
 /* Marquee */
 .marquee {
   display: flex;
+  width: 100%;
+  max-width: 100%;
   overflow: hidden;
   white-space: nowrap;
   user-select: none;
@@ -360,5 +364,18 @@ h1, h2, h3, h4 {
   .glow-hover:hover {
     box-shadow: none !important;
     border-color: var(--color-border) !important;
+  }
+}
+
+.reels-scroll {
+  width: 100%;
+  max-width: 100%;
+}
+
+@media (max-width: 560px) {
+  #stats-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 1rem !important;
+    padding: 1.2rem !important;
   }
 }
